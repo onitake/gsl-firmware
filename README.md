@@ -72,6 +72,7 @@ for copyright information.
 | DEXP          | Ursus KX210i                    | yes     | [firmware/dexp/ursus-kx210i](firmware/dexp/ursus-kx210i)       |
 | Teclast       | X3 Plus                         | yes     | [firmware/teclast/x3_plus](firmware/teclast/x3_plus)           |
 | Teclast       | X5 Pro                          | yes     | [firmware/teclast/x5_pro](firmware/teclast/x5_pro)             |
+| Teclast       | P85T (A523)                     | yes     | [firmware/teclast/p85t](firmware/teclast/p85t)                 |
 | Proworx       | MX049                           | yes     | [firmware/proworx/mx049](firmware/proworx/mx049)               |
 | Insignia      | Flex 8                          | yes     | [firmware/insignia/flex8](firmware/insignia/flex8)             |
 | Insignia      | Flex 11                         | yes     | [firmware/insignia/flex11](firmware/insignia/flex11)           |
